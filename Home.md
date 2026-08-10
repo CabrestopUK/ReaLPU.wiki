@@ -4,4 +4,4 @@ ReaLPU is a program that stands for Real Life Partition Unit - a program that is
 
 ***
 
-[[Basic CLI commands|basic CLI commands]]
+[[Basic CLI commands|basic-CLI-commands]]
