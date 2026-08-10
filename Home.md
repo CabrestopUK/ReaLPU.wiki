@@ -1,6 +1,8 @@
 # Welcome to the ReaLPU wiki!
 
-ReaLPU is a program that stands for Real Life Partition Unit - a program that is being developed to be a tool **to manage your finances, in a programmer way.** For now basic features include creating, deleting, paying and transferring between accounts.
+ReaLPU is a program that stands for Real Life Partition Unit - a program that is being developed to be a tool to **manage your finances, in a programmer way.** For now, basic features include creating, deleting, paying and transferring between accounts.
+
+This project is being built with a mostly modular philosophy so please feel free to have a read of the documentation if you want to write any features or automation
 
 ***
 
@@ -19,3 +21,9 @@ ReaLPU is a program that stands for Real Life Partition Unit - a program that is
 5. [[account-utils.h|account-utils.h]]
 
 6. [[type-utils.h|type-utils.h]]
+
+### the future
+
+i. [[Pull request requirements|Commits]]
+
+ii. [[Future plans|Roadmap]]
