@@ -1,0 +1,1 @@
+At the moment, we are working towards the Alpha 1.0 release, which is almost done, but needs a bit more work - mainly on saving.
