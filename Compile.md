@@ -3,20 +3,20 @@ To build the project, you need dependencies:
 * make (there is another way; however, this is easier to just have)
 * standard std library headers
 
-_Note: this project was built using a great windows c++/c environment w64devkit; check it out [here](https://github.com/skeeto/w64devkit)_
+_Note: We build this project in a great windows c++/c environment w64devkit; check it out [here](https://github.com/skeeto/w64devkit)_
 
 ***
-## compile (easy)
+## Compilation
 `make`
 
-Yes, it really is that simple; just type "make" into the directory the code is in, and my (sloppy) makefile will do all the heavy lifting.
+Yes, it really is that simple; just type "make" into the directory the code is in, and the makefile will do all the heavy lifting.
 
 `make clean` to remove all the waste object files
 
 `make check` to build with extra compiler flags `-Wall -Wextra -Wshadow -Werror`
 
 ***
-## compile (more difficult)
+## Manual compilation
 1. `g++ -c main.cpp -o main.o`
 	
 2. `g++ -c type-utils.cpp -o type-utils.o`
