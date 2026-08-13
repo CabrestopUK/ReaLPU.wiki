@@ -16,6 +16,6 @@
 
 ### the future
 
-i. [[Pull request requirements|Commits]]
+i. [[Contributing|Commits]]
 
 ii. [[Future plans|Roadmap]]
