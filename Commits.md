@@ -1,9 +1,9 @@
-## pull request requirements
+## Pull request requirements
 
-if you are indeed bored enough to work on this (why?) please adhere to these requirements before trying to merge code
-* no ai slop
-* stay modular
-* comment your code like this
+If you choose to help use out with this, please adhere to these requirements before trying to merge code:
+* Only human-written code;
+* Make code modular;
+* Comment your code as shown:
 
 `namespace {`
 
@@ -25,6 +25,6 @@ if you are indeed bored enough to work on this (why?) please adhere to these req
 
 `}`
 
-* thank you
+* Thank you for the help;
 
-* have fun!
+* Have "fun"!
