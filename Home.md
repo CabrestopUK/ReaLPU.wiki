@@ -14,7 +14,7 @@ This project is being built with a mostly modular philosophy so please feel free
 
 3. [[Basic CLI commands|basic-CLI-commands]]
 
-### under the hood
+### under the "hood" (bonnet)
 
 4. [[main.cpp|main.cpp]]
 
