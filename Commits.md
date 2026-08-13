@@ -1,8 +1,8 @@
 ## Pull request requirements
 
 If you choose to help use out with this, please adhere to these requirements before trying to merge code:
-* Only human-written code;
-* Make code modular;
+* Only human-written code (NO AI);
+* Make your code as modular as possible;
 * Comment your code as shown:
 
 `namespace {`
