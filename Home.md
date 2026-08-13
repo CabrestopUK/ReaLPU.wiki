@@ -24,6 +24,6 @@ This project is being built with a mostly modular philosophy so please feel free
 
 ### the future
 
-i. [[Pull request requirements|Commits]]
+i. [[Contributing|Commits]]
 
 ii. [[Future plans|Roadmap]]
