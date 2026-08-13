@@ -1,0 +1,1 @@
+This C plus plus file defines the "commands" such as n. It runs a loop which uses runs the corresponding function when you type a command. The function then uses splitstring to understand the syntax of your command and use that to run the requested action.
