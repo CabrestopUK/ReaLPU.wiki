@@ -6,8 +6,7 @@
 
 3. [[Basic CLI commands|basic-CLI-commands]]
 
-### Under the hood
-
+### Inner workings
 4. [[main.cpp|main.cpp]]
 
 5. [[account-utils.h|account-utils.h]]
