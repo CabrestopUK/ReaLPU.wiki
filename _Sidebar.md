@@ -6,7 +6,7 @@
 
 3. [[Basic CLI commands|basic-CLI-commands]]
 
-### under the hood
+### Under the hood
 
 4. [[main.cpp|main.cpp]]
 
@@ -14,7 +14,7 @@
 
 6. [[type-utils.h|type-utils.h]]
 
-### the future
+### The future
 
 i. [[Contributing|Commits]]
 
