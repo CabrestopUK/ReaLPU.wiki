@@ -29,3 +29,11 @@ show an account's info
 
 ## d
 display all accounts and their balances, no other arguments
+
+## o {file_name}
+save workspace to a file, for later use
+{file_name} - the file name or directory the intended file to be saved to is
+
+## i {file_name}
+load workspace from a file
+{file_name} - the file name or directory the intended file to be loaded from is
