@@ -22,7 +22,7 @@ This project is being built with a mostly modular philosophy so please feel free
 
 6. [[type-utils.h|type-utils.h]]
 
-### the future
+### The future
 
 i. [[Contributing|Commits]]
 
