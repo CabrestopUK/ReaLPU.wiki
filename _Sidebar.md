@@ -6,6 +6,10 @@
 
 3. [[Basic CLI commands|basic-CLI-commands]]
 
+4. [[The devs|The-devs]]
+
+5. [[AI policy|ai]]
+
 ### Inner workings
 4. [[main.cpp|main.cpp]]
 
