@@ -10,14 +10,14 @@
 
 5. [[AI policy|ai]]
 
-### Inner workings
-4. [[main.cpp|main.cpp]]
+### 6. Inner workings
+a. [[main.cpp|main.cpp]]
 
-5. [[account-utils.h|account-utils.h]]
+b. [[account-utils.h|account-utils.h]]
 
-6. [[type-utils.h|type-utils.h]]
+c. [[type-utils.h|type-utils.h]]
 
-### The future
+### 7. The future
 
 i. [[Contributing|Commits]]
 
